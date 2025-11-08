@@ -1,0 +1,2 @@
+clips==6.30
+streamlit==1.32.0
